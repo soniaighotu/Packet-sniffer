@@ -27,3 +27,14 @@ This project was developed strictly for educational purposes in a controlled env
 - Practical experience with packet capture tools
 - Insight into request-response communication patterns
 - Exposure to ethical network analysis practices
+
+## Screenshots
+
+![ICMP ping to google.com used to generate traffic](images/packet-sniffer1.png)
+ICMP ping to google.com used to generate traffic for testing.
+
+![Live packet capture showing DNS queries and ICMP replies](images/packet-sniffer2.png)
+Real-time packet sniffer output capturing DNS queries and ICMP traffic with payload previews.
+
+![Packet sniffer source code](images/packet-sniffer4.png)
+Python packet sniffer source code showing raw socket setup and protocol handling.
